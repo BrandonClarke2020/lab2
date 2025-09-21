@@ -49,6 +49,7 @@ function calculateTokens(e) {
     }<br>`;
     number = number % tokenValue;
   }
+  outputElement.innerHTML += `<br>Makes a total of ${inputElement.value}`
 }
 
 // document.addEventListener("DOMContentLoaded", function () {});
